@@ -45,7 +45,7 @@ export const business = {
     { "@type": "City", name: "Auckland" },
     { "@type": "Country", name: "New Zealand" },
   ],
-  sameAs: ["https://www.instagram.com/metro_movers_ltd/"],
+  sameAs: ["https://www.instagram.com/metro_movers_ltd/", "https://www.facebook.com/people/Metro-Movers/61596982778283/"],
 };
 
 // Renders one or more JSON-LD (structured data) blocks.

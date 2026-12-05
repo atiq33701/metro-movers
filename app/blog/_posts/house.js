@@ -15,7 +15,7 @@ export const housePosts = [
     date: "2026-11-17",
     category: "House Moving",
     service,
-    image: "/img/photos/2.png",
+    image: "/img/photos/2.webp",
     imageAlt: "Metro Movers team loading boxes and wrapped furniture outside a home",
     pos: "50% 50%",
     intro: [
@@ -92,7 +92,7 @@ export const housePosts = [
     date: "2026-09-28",
     category: "House Moving",
     service,
-    image: "/img/photos/3.png",
+    image: "/img/photos/3.webp",
     imageAlt: "Metro Movers team packing boxes and wrapping furniture ready for a move",
     pos: "50% 50%",
     intro: [
@@ -163,7 +163,7 @@ export const housePosts = [
     date: "2026-10-13",
     category: "House Moving",
     service,
-    image: "/img/photos/21.png",
+    image: "/img/photos/21.webp",
     imageAlt: "Metro Movers truck being loaded with boxes and furniture in the evening",
     pos: "50% 45%",
     intro: [

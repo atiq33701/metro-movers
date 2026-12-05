@@ -8,7 +8,7 @@ export const metadata = meta(
   "Moving Blog | Tips & Guides for Auckland and New Zealand | Metro Movers",
   "Moving guides from Metro Movers: house moving, office relocation, long distance moves, piano, pool table and spa pool moving, plus advice on moving prices and quotes.",
   "/blog",
-  "/img/photos/2.png"
+  "/img/photos/2.webp"
 );
 
 export default function Page() {
@@ -32,7 +32,7 @@ export default function Page() {
       <section className="pb-[clamp(28px,4vw,48px)]">
         <div className="wrap">
           <article className="grid overflow-hidden rounded-2xl border border-line bg-white md:grid-cols-[1.1fr_1fr]">
-            <Link href={`/blog/${latest.slug}`} className="block aspect-[16/10] bg-paper-2 md:aspect-auto" tabIndex={-1} aria-hidden="true">
+            <Link href={`/blog/${latest.slug}`} className="block aspect-16/10 bg-paper-2 md:aspect-auto" tabIndex={-1} aria-hidden="true">
               <img
                 width="800"
                 height="500"
@@ -72,7 +72,7 @@ export default function Page() {
       </section>
 
       <section className="bg-ink py-[clamp(40px,6vw,64px)] text-white">
-        <div className="wrap max-w-[820px] text-center">
+        <div className="wrap max-w-205 text-center">
           <h2>Planning a move in Auckland?</h2>
           <p className="text-[1.15rem] text-muted-dark">
             Send your pickup and delivery details, preferred date and move requirements to get started with Metro Movers.

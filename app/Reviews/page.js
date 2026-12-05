@@ -5,7 +5,7 @@ export const metadata = meta(
   "Customer Reviews | Metro Mover Auckland",
   "Read customer reviews and feedback about Metro Mover moving and relocation services in Auckland, New Zealand.",
   "/Reviews",
-  "/img/photos/2.png"
+  "/img/photos/2.webp"
 );
 
 const GOOGLE_URL =
@@ -17,7 +17,7 @@ const REVIEWS = [
     location: "Auckland",
     title: "2 bedroom apartment move",
     text: "Very professional service. We had to delay due to settlement delays so they did another job first. This was a more expensive quote, but the communication and customisation was superior so it was worth it to pay a little more. Moving is stressful enough without having mover surprises, so I recommend choosing Metro Movers.",
-    images: ["/img/photos/2.png", "/img/photos/3.png"],
+    images: ["/img/photos/2.webp", "/img/photos/3.webp"],
     response:
       "Thank you, Chris, for acknowledging our work. We hope to have the opportunity to serve you again next time!",
   },
@@ -35,7 +35,7 @@ const REVIEWS = [
     location: "Auckland",
     title: "2 bedroom apartment move",
     text: "Extremely efficient bunch of guys. Had our 2 bedroom apartment moved swiftly. Awesome communication and customer service.",
-    images: ["/img/photos/6.jpeg", "/img/photos/7.png"],
+    images: ["/img/photos/6.jpeg", "/img/photos/7.webp"],
     response:
       "Thank you very much for your trust. We look forward to serving you next time!",
   },
@@ -75,7 +75,7 @@ const REVIEWS = [
     location: "Auckland",
     title: "1 bedroom apartment move",
     text: "The guys were amazing! Clear communication, happy to adjust the booking for me and got everything where it needed to be with no problems. Highly recommend, they made it super easy!",
-    images: ["/img/photos/14.jpeg", "/img/photos/15.png"],
+    images: ["/img/photos/14.jpeg", "/img/photos/15.webp"],
     response:
       "Thank you very much for using our service. We appreciate your kind feedback and hope to serve you again in the future.",
   },
@@ -92,7 +92,7 @@ export default function Page() {
         <h1 className="mb-5 text-center">Customer Reviews</h1>
 
         <div className="mb-[clamp(28px,4vw,48px)] flex justify-center">
-          <div className="inline-flex flex-wrap items-center justify-center gap-3.5 rounded-[28px] border border-line bg-white px-[22px] py-2.5 shadow-xl">
+          <div className="inline-flex flex-wrap items-center justify-center gap-3.5 rounded-[28px] border border-line bg-white px-5.5 py-2.5 shadow-xl">
             <div className="font-semibold text-muted">What Our Customers Say</div>
             <div className="text-[1.1rem] text-[#f4b400]"><Stars /></div>
             <p className="m-0 font-semibold text-muted">Customer feedback about Metro Mover</p>
@@ -107,7 +107,7 @@ export default function Page() {
           </div>
         </div>
 
-        <div className="grid gap-[22px] md:grid-cols-2">
+        <div className="grid gap-5.5 md:grid-cols-2">
           {REVIEWS.map((r) => (
             <div key={r.name} className="flex flex-col gap-3 rounded-2xl border border-line bg-white p-6">
               <div className="flex items-start justify-between gap-3">
@@ -141,9 +141,9 @@ export default function Page() {
           ))}
         </div>
 
-        <div className="mx-auto mb-4 mt-12 max-w-[640px] rounded-2xl border border-line bg-white px-7 py-8 text-center">
+        <div className="mx-auto mb-4 mt-12 max-w-160 rounded-2xl border border-line bg-white px-7 py-8 text-center">
           <h2 className="mb-2">Moved with us recently?</h2>
-          <p className="mb-[18px] text-muted">
+          <p className="mb-4.5 text-muted">
             Share your experience on Google and help other customers learn more about Metro Mover.
           </p>
           <a className="btn btn-primary" href={GOOGLE_URL} target="_blank" rel="noopener noreferrer">

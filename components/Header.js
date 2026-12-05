@@ -12,6 +12,7 @@ const SERVICES = [
   ["/piano-movers", "Piano Movers"],
   ["/pool-table-movers", "Pool Table Movers"],
   ["/spa-pool-movers", "Spa Pool Movers"],
+  ["/furniture-delivery", "Furniture Delivery"],
 ];
 
 const WHATSAPP = "https://wa.me/64226871426";

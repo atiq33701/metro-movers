@@ -10,12 +10,13 @@ export const metadata = meta(
 );
 
 const SERVICES = [
-  ["House Moving", "Moving services for homes and households, with careful handling of your belongings from pick-up to drop-off.", "/house-moving", "/img/photos/2.png"],
+  ["House Moving", "Moving services for homes and households, with careful handling of your belongings from pick-up to drop-off.", "/house-moving", "/img/photos/2.webp"],
   ["Office Moving", "Office relocation services to help move workplace furniture, equipment and other items between locations.", "/office-movers", "/img/photos/12.jpeg"],
   ["Long Distance Moving", "Long distance moving services across New Zealand for customers relocating between cities and regions.", "/long-distance-movers-nz", "/img/photos/4.jpeg"],
-  ["Piano Movers", "Upright, grand and digital pianos moved with careful planning around stairs, doorways and access.", "/piano-movers", "/img/photos/15.png"],
+  ["Piano Movers", "Upright, grand and digital pianos moved with careful planning around stairs, doorways and access.", "/piano-movers", "/img/photos/15.webp"],
   ["Pool Table Movers", "Heavy pool tables moved between homes, garages and venues, with access reviewed before moving day.", "/pool-table-movers", "/img/photos/17.jpeg"],
   ["Spa Pool Movers", "Spa pools moved between properties, with site access, preparation and timing discussed up front.", "/spa-pool-movers", "/img/photos/19.jpeg"],
+  ["Furniture Delivery", "Furniture collected, wrapped and delivered with care — single items, store purchases and full loads across Auckland.", "/furniture-delivery", "/img/photos/2.webp"],
 ].map(([title, description, href, image], i) => ({
   id: `service-${i + 1}`,
   number: String(i + 1).padStart(2, "0"),
@@ -49,7 +50,7 @@ export default function Page() {
             <ScrollButton
               key={s.id}
               target={s.id}
-              className="flex cursor-pointer flex-col items-start gap-1.5 rounded-[10px] border border-line bg-white px-[18px] py-4 text-left transition hover:-translate-y-0.5 hover:border-orange hover:shadow-lg"
+              className="flex cursor-pointer flex-col items-start gap-1.5 rounded-[10px] border border-line bg-white px-4.5 py-4 text-left transition hover:-translate-y-0.5 hover:border-orange hover:shadow-lg"
             >
               <span className="font-display text-[.85rem] font-extrabold tracking-wider text-orange-deep">
                 {s.number}
@@ -90,7 +91,7 @@ export default function Page() {
                 alt={`${s.title} - Metro Mover Auckland`}
                 loading="lazy"
                 src={s.image}
-                className="block aspect-[4/3] w-full rounded-2xl object-cover shadow-xl"
+                className="block aspect-4/3 w-full rounded-2xl object-cover shadow-xl"
               />
             </div>
           </div>

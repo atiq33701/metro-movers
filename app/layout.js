@@ -2,7 +2,7 @@
 import "./globals.css";
 import Script from "next/script";
 import Link from "next/link";
-import { FaInstagram } from "react-icons/fa";
+import { FaInstagram, FaFacebookF } from "react-icons/fa";
 import Header from "../components/Header";
 import { BackToTop } from "../components/Client";
 import { QuoteProvider } from "../components/Quote";
@@ -34,6 +34,7 @@ const SERVICE_LINKS = [
   ["/piano-movers", "Piano Movers"],
   ["/pool-table-movers", "Pool Table Movers"],
   ["/spa-pool-movers", "Spa Pool Movers"],
+  ["/furniture-delivery", "Furniture Delivery"],
   ["/pricing", "Pricing"],
   ["/Service", "All Services"],
 ];
@@ -114,6 +115,15 @@ export default function RootLayout({ children }) {
                       className="inline-flex size-10 items-center justify-center rounded-full border border-ink-3 bg-ink-2 transition-colors hover:bg-ink-3"
                     >
                       <FaInstagram className="text-red-400" size={22} />
+                    </a>
+                    <a
+                      href="https://www.facebook.com/people/Metro-Movers/61596982778283/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Metro Movers on Facebook"
+                      className="inline-flex size-10 items-center justify-center rounded-full border border-ink-3 bg-ink-2 transition-colors hover:bg-ink-3"
+                    >
+                      <FaFacebookF className="text-blue-500" size={20} />
                     </a>
                   </div>
                 </div>

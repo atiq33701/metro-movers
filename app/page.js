@@ -11,10 +11,10 @@ export const metadata = meta(
 );
 
 const SERVICES = [
-  ["/house-moving", "/img/photos/2.png", "House moving services in Auckland", "House moving", "Moving apartments, townhouses and family homes across Auckland with careful handling of your furniture and belongings."],
-  ["/office-movers", "/img/photos/21.png", "Office and commercial moving services", "Office & commercial", "Professional office and commercial relocation services for businesses moving within Auckland."],
+  ["/house-moving", "/img/photos/2.webp", "House moving services in Auckland", "House moving", "Moving apartments, townhouses and family homes across Auckland with careful handling of your furniture and belongings."],
+  ["/office-movers", "/img/photos/21.webp", "Office and commercial moving services", "Office & commercial", "Professional office and commercial relocation services for businesses moving within Auckland."],
   ["/long-distance-movers-nz", "/img/photos/4.jpeg", "Long distance moving services in New Zealand", "Long distance", "Long distance moving services from Auckland to locations throughout New Zealand."],
-  ["/piano-movers", "/img/photos/15.png", "Auckland Piano Movers", "Piano Movers", "Metro Mover can help move upright, grand and digital pianos between homes, venues and storage."],
+  ["/piano-movers", "/img/photos/15.webp", "Auckland Piano Movers", "Piano Movers", "Metro Mover can help move upright, grand and digital pianos between homes, venues and storage."],
 ];
 
 const icon = {
@@ -94,34 +94,34 @@ export default function Page() {
               House, office and long distance removals across Auckland and New Zealand, with a moving team focused on careful handling and reliable service.
             </p>
             <div className="flex animate-rise flex-wrap gap-3 [animation-delay:.42s]">
-              <QuoteButton className="btn btn-primary px-[30px] py-[17px] text-[1.08rem] max-[560px]:hidden">Get a Quote</QuoteButton>
-              <a className="btn btn-outline px-[30px] py-[17px] text-[1.08rem]" href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+              <QuoteButton className="btn btn-primary px-7.5 py-4.25 text-[1.08rem] max-[560px]:hidden">Get a Quote</QuoteButton>
+              <a className="btn btn-outline px-7.5 py-4.25 text-[1.08rem]" href={WHATSAPP} target="_blank" rel="noopener noreferrer">
                 WhatsApp Us
               </a>
             </div>
-            <ul className="mb-0 mt-[22px] flex animate-rise list-none flex-wrap gap-x-[18px] gap-y-2 p-0 text-[.95rem] text-muted [animation-delay:.55s]">
+            <ul className="mb-0 mt-5.5 flex animate-rise list-none flex-wrap gap-x-4.5 gap-y-2 p-0 text-[.95rem] text-muted [animation-delay:.55s]">
               {["Auckland based", "Serving Auckland", "Moving services", "Quote available"].map((t) => (
-                <li key={t} className="relative pl-4 before:absolute before:left-0 before:top-[9px] before:size-2 before:rotate-45 before:rounded-[2px] before:bg-orange before:content-['']">
+                <li key={t} className="relative pl-4 before:absolute before:left-0 before:top-2.25 before:size-2 before:rotate-45 before:rounded-xs before:bg-orange before:content-['']">
                   {t}
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="relative animate-rise [animation-delay:.3s] max-lg:order-first max-lg:max-w-[640px]">
-            <div className="absolute inset-0 -bottom-[18px] -right-[18px] left-[18px] top-[18px] rounded-2xl bg-orange max-lg:-bottom-3 max-lg:-right-3 max-lg:left-3 max-lg:top-3" />
+          <div className="relative animate-rise [animation-delay:.3s] max-lg:order-first max-lg:max-w-160">
+            <div className="absolute inset-0 -bottom-4.5 -right-4.5 left-4.5 top-4.5 rounded-2xl bg-orange max-lg:-bottom-3 max-lg:-right-3 max-lg:left-3 max-lg:top-3" />
             <Carousel />
-            <div className="absolute -left-3.5 bottom-7 z-[4] grid gap-0.5 rounded-xl border-l-[6px] border-orange bg-ink py-3 pl-3.5 pr-[18px] text-white shadow-2xl max-lg:bottom-4 max-lg:left-2 max-[560px]:bottom-3 max-[560px]:left-0">
+            <div className="absolute -left-3.5 bottom-7 z-4 grid gap-0.5 rounded-xl border-l-[6px] border-orange bg-ink py-3 pl-3.5 pr-4.5 text-white shadow-2xl max-lg:bottom-4 max-lg:left-2 max-[560px]:bottom-3 max-[560px]:left-0">
               <span className="font-display text-[1.05rem] font-extrabold leading-tight">Get a moving quote</span>
               <span className="text-[.85rem] text-muted-dark">Contact Metro Movers today</span>
             </div>
           </div>
 
-          <QuoteButton className="btn btn-primary order-first hidden px-[30px] py-[17px] text-[1.08rem] max-[560px]:flex">Get a Quote</QuoteButton>
+          <QuoteButton className="btn btn-primary order-first hidden px-7.5 py-4.25 text-[1.08rem] max-[560px]:flex">Get a Quote</QuoteButton>
         </div>
 
         <div className="bg-ink text-white">
-          <div className="wrap grid grid-cols-2 gap-4 py-[22px] text-center lg:grid-cols-4">
+          <div className="wrap grid grid-cols-2 gap-4 py-5.5 text-center lg:grid-cols-4">
             {[
               ["Auckland", "Moving services across Auckland"],
               ["Homes", "House moving services"],
@@ -157,10 +157,10 @@ export default function Page() {
                 href={href}
                 className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-paper transition hover:-translate-y-1 hover:shadow-xl"
               >
-                <div className="aspect-[4/3] overflow-hidden bg-ink-2">
+                <div className="aspect-4/3 overflow-hidden bg-ink-2">
                   <img width="600" alt={alt} loading="lazy" src={img} className="block size-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 </div>
-                <div className="flex flex-1 flex-col px-5 pb-5 pt-[18px]">
+                <div className="flex flex-1 flex-col px-5 pb-5 pt-4.5">
                   <h3>{title}</h3>
                   <p className="flex-1 text-[.97rem] text-muted">{text}</p>
                   <span className="font-display font-bold text-orange-deep">Learn more →</span>
@@ -179,7 +179,7 @@ export default function Page() {
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {WHY.map(([title, text, paths]) => (
-              <div key={title} className="relative overflow-hidden rounded-2xl border border-line bg-white px-6 py-[26px] before:absolute before:inset-y-0 before:left-0 before:w-[5px] before:bg-orange before:content-['']">
+              <div key={title} className="relative overflow-hidden rounded-2xl border border-line bg-white px-6 py-6.5 before:absolute before:inset-y-0 before:left-0 before:w-1.25 before:bg-orange before:content-['']">
                 <svg viewBox="0 0 24 24" {...icon} className="mb-3.5 size-11 text-orange-deep">{paths}</svg>
                 <h3>{title}</h3>
                 <p className="m-0 text-[.97rem] text-muted">{text}</p>
@@ -205,19 +205,19 @@ export default function Page() {
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-line bg-white shadow-xl before:block before:h-2 before:stripe before:content-['']">
-            <div className="grid gap-1 px-[26px] pb-3 pt-6">
+            <div className="grid gap-1 px-6.5 pb-3 pt-6">
               <span className="text-[.8rem] uppercase tracking-widest text-muted">Metro Movers</span>
               <span className="font-display text-[2.4rem] font-extrabold leading-tight">Get a Quote</span>
               <span className="text-[.9rem] text-muted">Based on your moving requirements</span>
             </div>
-            <ul className="m-0 list-none px-[26px] pb-6 pt-2">
+            <ul className="m-0 list-none px-6.5 pb-6 pt-2">
               {[
                 "House and residential moves",
                 "Office and commercial relocations",
                 "Long distance moving services",
                 "Auckland and New Zealand moving services",
               ].map((t) => (
-                <li key={t} className="relative border-t border-dashed border-line py-[9px] pl-[26px] before:absolute before:left-0 before:font-bold before:text-orange-deep before:content-['✓']">
+                <li key={t} className="relative border-t border-dashed border-line py-2.25 pl-6.5 before:absolute before:left-0 before:font-bold before:text-orange-deep before:content-['✓']">
                   {t}
                 </li>
               ))}
@@ -234,10 +234,10 @@ export default function Page() {
               width="900"
               alt="Metro Movers moving team"
               loading="lazy"
-              src="/img/photos/3.png"
+              src="/img/photos/3.webp"
               className="block w-full rounded-2xl shadow-xl"
             />
-            <div className="absolute -bottom-3.5 -right-3 rounded-xl bg-orange px-[18px] py-3 text-ink shadow-xl max-lg:bottom-2 max-lg:right-2">
+            <div className="absolute -bottom-3.5 -right-3 rounded-xl bg-orange px-4.5 py-3 text-ink shadow-xl max-lg:bottom-2 max-lg:right-2">
               <span className="block font-display text-[1.8rem] font-extrabold leading-none">Metro</span>
               <span className="text-[.8rem] font-semibold">Movers services</span>
             </div>
@@ -249,9 +249,9 @@ export default function Page() {
             <p className="text-[1.15rem] text-ink-3">
               Metro Movers is an Auckland based moving company. The company provides moving services for homes, offices and longer-distance relocations across Auckland and New Zealand.
             </p>
-            <ul className="mb-[22px] list-none p-0">
+            <ul className="mb-5.5 list-none p-0">
               {["Residential and house moving", "Office and commercial moving", "Long distance moving services"].map((t) => (
-                <li key={t} className="relative border-b border-line py-2 pl-[26px] before:absolute before:left-0.5 before:font-bold before:text-orange-deep before:content-['✓']">
+                <li key={t} className="relative border-b border-line py-2 pl-6.5 before:absolute before:left-0.5 before:font-bold before:text-orange-deep before:content-['✓']">
                   {t}
                 </li>
               ))}
@@ -275,7 +275,7 @@ export default function Page() {
             </div>
           </div>
 
-          <div className="mb-[22px] grid gap-5 lg:grid-cols-3">
+          <div className="mb-.5 grid gap-5 lg:grid-cols-3">
             {REVIEWS.map(([text, name, place]) => (
               <blockquote key={name} className="m-0 rounded-2xl border border-ink-3 bg-ink-2 p-6">
                 <div className="mb-2.5 tracking-[2px] text-orange">★★★★★</div>
@@ -307,11 +307,11 @@ export default function Page() {
             </dl>
           </div>
 
-          <div className="min-h-[360px] overflow-hidden rounded-2xl border border-line shadow-xl">
+          <div className="min-h-90 overflow-hidden rounded-2xl border border-line shadow-xl">
             <iframe
               title="Metro Movers location map"
               src="https://www.google.com/maps?q=-37.1865294,174.9916907&output=embed"
-              className="block size-full min-h-[360px] border-0"
+              className="block size-full min-h-90 border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen

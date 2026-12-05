@@ -86,7 +86,7 @@ export const officePosts = [
     date: "2026-09-18",
     category: "Office Moving",
     service,
-    image: "/img/photos/18.png",
+    image: "/img/photos/18.webp",
     imageAlt: "Metro Movers team member moving equipment along a corridor with a trolley",
     pos: "50% 35%",
     intro: [

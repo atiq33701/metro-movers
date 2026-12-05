@@ -16,7 +16,7 @@ export const specialtyPosts = [
     date: "2026-11-07",
     category: "Piano Moving",
     service: piano,
-    image: "/img/photos/15.png",
+    image: "/img/photos/15.webp",
     imageAlt: "Metro Movers team member standing beside a piano in an empty room",
     pos: "50% 40%",
     intro: [

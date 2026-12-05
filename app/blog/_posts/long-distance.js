@@ -13,7 +13,7 @@ export const longDistancePosts = [
     date: "2026-10-28",
     category: "Long Distance",
     service,
-    image: "/img/photos/7.png",
+    image: "/img/photos/7.webp",
     imageAlt: "Metro Movers trucks driving past the Auckland skyline at sunset",
     pos: "50% 55%",
     intro: [
