@@ -3,7 +3,7 @@ import { QuoteButton } from "../../components/Quote";
 import { Ld, WHATSAPP, business, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Moving Company Prices Auckland | Metro Mover",
+  "Moving Company Prices Auckland | Metro Movers",
   "Learn how Metro Mover quotes for house, office and long distance moves in Auckland. Get a moving quote based on your addresses, move size, access and requirements.",
   "/pricing",
   "/img/photos/15.webp"
