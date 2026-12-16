@@ -2,7 +2,7 @@
 import { Landing, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Spa Pool Movers Auckland | Spa Pool Moving | Metro Mover",
+  "Spa Pool Movers Auckland | Spa Pool Moving | Metro Movers",
   "Spa pool moving services in Auckland from Metro Mover. Tell us about your spa pool, its location and the access at both addresses for a moving quote.",
   "/spa-pool-movers",
   "/img/photos/19.jpeg"
