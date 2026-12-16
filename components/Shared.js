@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { QuoteButton } from "./Quote";
 
-export const SITE = "https://www.metromovers.co.nz";
+export const SITE = "https://www.metromover.co.nz";
 export const WHATSAPP = "https://wa.me/64226871426";
 
 // Page <head> data: title, description, canonical URL, Open Graph and Twitter.
@@ -36,7 +36,7 @@ export const business = {
   "@context": "https://schema.org",
   "@type": "MovingCompany",
   name: "Metro Movers",
-  telephone: "+64226871426",
+  url: SITE, telephone: "+64226871426",
   image: "/img/logo.png",
   logo: "/img/logo.png",
   address,
@@ -92,7 +92,7 @@ export function Landing({ d }) {
       serviceType: d.serviceType,
       name: d.serviceName,
       description: d.serviceDescription,
-      provider: { "@type": "MovingCompany", name: "Metro Movers", telephone: "+64226871426", address },
+      provider: { "@type": "MovingCompany", name: "Metro Movers", url: SITE, telephone: "+64226871426", address },
       areaServed: { "@type": "City", name: d.serviceArea },
     },
   ];
