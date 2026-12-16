@@ -2,7 +2,7 @@
 import { Landing, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Pool Table Movers Auckland | Pool Table Moving | Metro Mover",
+  "Pool Table Movers Auckland | Pool Table Moving | Metro Movers",
   "Pool table moving services in Auckland from Metro Mover. Heavy slate and full-size tables moved with careful planning. Tell us about your table and access for a quote.",
   "/pool-table-movers",
   "/img/photos/17.jpeg"

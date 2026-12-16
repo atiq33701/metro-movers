@@ -10,10 +10,10 @@ import { QuoteProvider } from "../components/Quote";
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-H6X4F7C6L5";
 
 export const metadata = {
-  metadataBase: new URL("https://www.metromovers.co.nz"),
+  metadataBase: new URL("https://www.metromover.co.nz"),
   title: "Metro Movers | Moving Services in Auckland",
   description: "Metro Movers provides moving and relocation services across Auckland, New Zealand.",
-  applicationName: "Metro Movers",
+  verification: { google: "oLuisCsnd7EW4yZ7GQUktu-cgxIf7wc7AjEDFG6foMY" }, applicationName: "Metro Movers",
   icons: {
     icon: [
       { url: "/img/favicon1.png", sizes: "32x32", type: "image/png" },

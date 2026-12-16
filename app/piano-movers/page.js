@@ -2,7 +2,7 @@
 import { Landing, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Piano Movers Auckland | Upright & Grand Piano Moving | Metro Mover",
+  "Piano Movers Auckland | Upright & Grand Piano Moving | Metro Movers",
   "Piano moving services in Auckland from Metro Mover. Upright, grand and digital pianos moved with careful planning. Tell us about your piano and access for a quote.",
   "/piano-movers",
   "/img/photos/15.webp"
