@@ -2,7 +2,7 @@
 import { Landing, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Office Movers Auckland | Commercial Relocations | Metro Mover",
+  "Office Movers Auckland | Commercial Relocations | Metro Movers",
   "Metro Mover provides office moving and commercial relocation services across Auckland. Move desks, office furniture, equipment and stock with a quote based on your requirements.",
   "/office-movers",
   "/img/photos/6.jpeg"
