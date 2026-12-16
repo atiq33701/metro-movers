@@ -4,7 +4,7 @@ import { ScrollButton } from "../../components/Client";
 import { Ld, business, meta } from "../../components/Shared";
 
 export const metadata = meta(
-  "Moving Services Auckland | Metro Mover",
+  "Moving Services Auckland | Metro Movers",
   "Metro Mover provides house, apartment, office, furniture and long distance moving, piano, pool table and spa pool moving in Auckland, New Zealand.",
   "/Service"
 );
